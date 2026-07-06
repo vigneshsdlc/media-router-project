@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/media-router-project/static/css/main.f75c79e9.css",
-    "main.js": "/media-router-project/static/js/main.6323e7cf.js",
+    "main.js": "/media-router-project/static/js/main.cf93a288.js",
     "static/js/453.efad2354.chunk.js": "/media-router-project/static/js/453.efad2354.chunk.js",
     "index.html": "/media-router-project/index.html",
     "main.f75c79e9.css.map": "/media-router-project/static/css/main.f75c79e9.css.map",
-    "main.6323e7cf.js.map": "/media-router-project/static/js/main.6323e7cf.js.map",
+    "main.cf93a288.js.map": "/media-router-project/static/js/main.cf93a288.js.map",
     "453.efad2354.chunk.js.map": "/media-router-project/static/js/453.efad2354.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f75c79e9.css",
-    "static/js/main.6323e7cf.js"
+    "static/js/main.cf93a288.js"
   ]
 }
