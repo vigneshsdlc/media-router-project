@@ -1,0 +1,463 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+/* APP CONTAINER */
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #ff6a00, #ff3c00);
+  color: white;
+  padding: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+.Nav {
+  background-color: #222;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* SEARCH */
+.searchForm {
+  display: flex;
+  justify-content: center;
+}
+
+#search {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+/* MENU */
+.Nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.Nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.Nav ul li a:hover {
+  color: #ff6a00;
+}
+
+/* MAIN CONTENT */
+.Home {
+  width: 70%;
+  margin: 30px auto;
+}
+
+/* POST CARD */
+.post {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.post h2 {
+  margin-bottom: 8px;
+  color: #ff3c00;
+}
+
+.postDate {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.postBody {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+  margin-top: auto;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* postpage css */
+/* Main container */
+.NewPost {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f3f3f3;
+}
+
+/* Heading */
+.NewPost h2 {
+  color: #ff4d00;
+  margin-bottom: 1.5rem;
+}
+
+/* Form box */
+.newPostForm {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.newPostForm label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+/* Input & Textarea */
+.newPostForm input,
+.newPostForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.newPostForm input:focus,
+.newPostForm textarea:focus {
+  border-color: #ff4d00;
+  box-shadow: 0 0 5px rgba(255, 77, 0, 0.3);
+}
+
+/* Textarea height */
+.newPostForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Submit button */
+#butPost {
+  padding: 10px;
+  background-color: #ff4d00;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+#butPost:hover {
+  background-color: #e04300;
+}
+
+
+
+/* About & Missing css */
+/* Common Page Layout */
+.Page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f3f3f3;
+}
+
+/* Card Style */
+.card {
+  max-width: 700px;
+  width: 100%;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Center content */
+.center {
+  text-align: center;
+}
+
+/* Headings */
+.card h2 {
+  color: #ff4d00;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Highlight text */
+.highlight {
+  margin-top: 1.5rem;
+  font-weight: bold;
+  color: #ff4d00;
+}
+
+/* 404 large code */
+.error-code {
+  font-size: 4rem;
+  color: #ff4d00;
+  margin-bottom: 0.5rem;
+}
+
+/* Home button */
+.home-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 10px 20px;
+  background-color: #ff4d00;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: #e04300;
+}
+
+
+/* postpage css */
+/* Wrapper */
+.singlePost {
+  width: 95%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+/* Card Style */
+.singlePostCard {
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Title */
+.singlePostTitle {
+  font-size: 26px;
+  color: #5a6fd1;
+  margin-bottom: 8px;
+}
+
+/* Date */
+.singlePostDate {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Body */
+.singlePostBody {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Delete Button */
+/* Modern Delete Button */
+.deleteBtn {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #ff4d4d, #d60000);
+  box-shadow: 0 4px 10px rgba(214, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.deleteBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(214, 0, 0, 0.4);
+  background: linear-gradient(135deg, #ff1a1a, #a80000);
+}
+
+/* Click Effect */
+.deleteBtn:active {
+  transform: scale(0.96);
+}
+
+/* ============================= */
+/* EDIT BUTTON */
+/* ============================= */
+.editbutton {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  color: #fff;
+
+  /* Gradient theme match */
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+
+  /* Shadow */
+  box-shadow: 0 4px 10px rgba(91, 134, 229, 0.3);
+
+  /* Smooth animation */
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+/* Hover */
+.editbutton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(91, 134, 229, 0.4);
+  background: linear-gradient(135deg, #2bbec9, #4a6cf7);
+}
+
+/* Click effect */
+.editbutton:active {
+  transform: scale(0.96);
+}
+/* Post Not Found */
+.postNotFound {
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.backHomeLink {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #5a6fd1;
+  font-weight: bold;
+}
+
+.backHomeLink:hover {
+  text-decoration: underline;
+}
+
+
+/* ============================= */
+/* EDIT POST PAGE */
+/* ============================= */
+.EditPost {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.EditPost h2 {
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Form Card */
+.editPostForm {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.editPostForm label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+/* Inputs */
+.editPostForm input,
+.editPostForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus */
+.editPostForm input:focus,
+.editPostForm textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.3);
+}
+
+.editPostForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Button */
+.editPostForm button {
+  padding: 12px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.editPostForm button:hover {
+  opacity: 0.9;
+}
