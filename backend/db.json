@@ -1,0 +1,17 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Started Learning React",
+      "datetime": "Feb 25, 2026 09:15:10 AM",
+      "body": "Today I started learning React basics like components, props, and state management. Feeling excited!"
+    },
+    {
+      "id": "3",
+      "title": "Mini Project will completed",
+      "datetime": "June 29, 2026 1:59:45 PM",
+      "body": "Built a simple social media UI using React Router. Routing concept now clear!"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
